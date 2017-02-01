@@ -1,5 +1,5 @@
 SLACK GROUP CONVERSATION
-Start Date: January 23rd, End Date: January 2nd 
+Start Date: January 23rd, End Date: February 2nd 
 *   [2017-01-23T21:52:05Z] mukulika.dey: Hi guys! Can you send me your usernames for github account so I can add you as collaborators to the repository? 
 * [2017-01-23T21:52:46Z] jonathan: j-suguma 
 *   [2017-01-24T00:08:33Z] gab: snoscope
