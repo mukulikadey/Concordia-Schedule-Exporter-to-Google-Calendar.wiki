@@ -1,7 +1,8 @@
-The goal of this project is to create a plug-in for moodle with the following features:      
- 
-1. First get the student and/or TA’s schedule to our website 
-2. Export the student and/or TA’s schedule to google calendar
-3. Export the student and/or TA’s schedule to PDF or jpeg format
-4. If TA modifies the schedule (room/date/time changes/description on course), it will refresh on the student’s calendar. (Optional feature - if time permits, we will add it to our plug-in) 
+The goal of this project is to create a web application with the following features:   
+
+-Students can display schedule by choosing their courses    
+-Export the student and/or TA’s schedule to google calendar    
+-Export the student and/or TA’s schedule to PDF or jpeg format   
+-Notify students about any changes made to their courses    
+-TA can upload documents to the application for students to see   
 
