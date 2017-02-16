@@ -1,4 +1,5 @@
-Meeting 4 Minutes:
+Meeting 4 Minutes:  
+Date: February 15, 2017    
 Start time: 4:30 – end time: 5:00
 -	Closed user stories
 -	Closed tasks
