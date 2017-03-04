@@ -9,5 +9,6 @@ We presented the following  to our TA:
 
 TA - comments:       
 * Make sure to specify which task is assigned to who    
-* Have the expected and actual burndown chart for Sprint 3          
+* Have the expected and actual burndown chart for Sprint 3  
+* Make sure that the architecture design that we choose matches our code           
 
