@@ -16,3 +16,4 @@ Start time: 11:30 – end time: 12:05
 -------- User should be able to remove courses   
 
 * We did our planning poker to determine the story points and efforts  needed for each story and its respective subtask.
+* We decided to push notification story to sprint 5. If there is time, we will work on it on Sprint 4   
