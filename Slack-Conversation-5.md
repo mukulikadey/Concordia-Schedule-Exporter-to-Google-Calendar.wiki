@@ -1,3 +1,5 @@
+Conversation: February 23 - March 18
+
 Channel history
   [2017-02-23T21:48:35Z] samratdebroy: I tried adding the attribut onClick={this.addSection(sections_array[i].section)} inside the button, but as soon as I do that, it triggers a button click for every section in the array. The buttons get triggered every time I edit the value in the "Add Course" text box. As in if I'm trying to print ONE section name in the console, it prints out EVERY section name contained within a given course number EVERY SINGLE TIME I  edit the text field (even without pressing enter, a single keystroke seems enough to trigger all the buttons)
   
