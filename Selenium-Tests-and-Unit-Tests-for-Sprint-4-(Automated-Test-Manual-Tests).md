@@ -48,7 +48,7 @@ Unit Test Cases:
 
 
 
-5.
+5. For Sprint 4 this was manually Tested. Result=PASSED
 
 **Given** that I am a student   
 **And** I am logged into CUSE website    
@@ -67,7 +67,7 @@ Unit Test Cases:
 **And** I hover over my selected course   
 **Then** an “x” button will appear  
 
-7. For Sprint 4 this was Manually Tested
+7. For Sprint 4 this was Manually Tested. Result = PASSED
 
 **Given** that I am a valid user,   
 **And** that I am logged in,   
@@ -77,7 +77,7 @@ Unit Test Cases:
 
 
 
-8. For Sprint 4 this was Manually Tested
+8. For Sprint 4 this was Manually Tested. Result=PASSED
 
 **Given** that I am a TA or professor   
 **And** I am logged in and on the schedule page,   
