@@ -8,7 +8,8 @@ fillNoClassThisDay
 
 Weekdays
 *   ✓ check weekday - Ensures that the checkWeekday function is not errored.
-*   populate
+
+populate
 *   ✓ populate timetable - Ensures that the populate function returns a populated timetable.
 *   ✓ timetable object - Ensures that the returned timetable is an object.
 
