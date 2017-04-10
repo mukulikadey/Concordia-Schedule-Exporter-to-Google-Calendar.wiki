@@ -67,4 +67,12 @@ Manually Tested for Sprint 5  Result:PASSED
 Given I am on the CUSE website    
 And I have a notification    
 When I view the notification    
-Then I should be able to delete it     
+Then I should be able to delete it    
+
+Given I am a professor   
+When I log into CUSE   
+Then there will be a section on the page for me to add a TA   
+
+Given I am a student     
+When I log into CUSE   
+Then I will not be able to add a TA    
